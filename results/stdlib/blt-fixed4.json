@@ -1,0 +1,74 @@
+{
+ "run": "blt-fixed4",
+ "final_bpb": 1.6068155478632415,
+ "curve": [
+  {
+   "step": 250,
+   "bpb": 2.5700644059655526
+  },
+  {
+   "step": 500,
+   "bpb": 2.161473398503531
+  },
+  {
+   "step": 750,
+   "bpb": 1.9735695612262547
+  },
+  {
+   "step": 1000,
+   "bpb": 1.8646498742449538
+  },
+  {
+   "step": 1250,
+   "bpb": 1.7698477701206912
+  },
+  {
+   "step": 1500,
+   "bpb": 1.7245543331981363
+  },
+  {
+   "step": 1750,
+   "bpb": 1.6703715000134476
+  },
+  {
+   "step": 2000,
+   "bpb": 1.6432568657632367
+  },
+  {
+   "step": 2250,
+   "bpb": 1.6172532394375994
+  },
+  {
+   "step": 2500,
+   "bpb": 1.6068155478632415
+  }
+ ],
+ "params": 4768000,
+ "avg_patch_bytes": 4.0,
+ "flops_per_byte": 2457600.0,
+ "seconds": 676.2702879905701,
+ "k": 4,
+ "config": {
+  "runs": [
+   "gpt",
+   "blt-fixed4",
+   "blt-entropy4",
+   "blt-space",
+   "blt-entropy4-nohash",
+   "blt-fixed8",
+   "blt-entropy8"
+  ],
+  "T": 256,
+  "bs": 16,
+  "steps": 2500,
+  "entropy_steps": 1500,
+  "lr": 0.002,
+  "warmup": 100,
+  "max_patch": 16,
+  "eval_every": 250,
+  "threads": 8,
+  "max_bytes": 12000000,
+  "seed": 0,
+  "out": "results/stdlib"
+ }
+}
